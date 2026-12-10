@@ -1,5 +1,5 @@
 /* Service worker : mise en cache de l'application pour l'usage hors ligne. Aucune requête vers un autre site. */
-const CACHE = 'nutri-adb17c0cd8';
+const CACHE = 'nutri-be9421ffb2';
 const FILES = ["./","./index.html","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png","./icons/splash-1170x2532.png","./icons/splash-1290x2796.png"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); /* PAS de skipWaiting automatique : la mise à jour attend l'accord de la personne */ });
 self.addEventListener('message', (e) => { if (e.data === 'SKIP_WAITING') self.skipWaiting(); });
