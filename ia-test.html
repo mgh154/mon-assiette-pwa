@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mon Assiette — banc d'essai IA locale</title>
+<style>body{font-family:system-ui;margin:0;padding:16px;max-width:720px;margin:auto;background:#f7f5ef;color:#222}h1{font-size:20px}pre,textarea{width:100%;box-sizing:border-box;font-size:12px;background:#fff;border:1px solid #ccc;border-radius:8px;padding:8px}pre{white-space:pre-wrap;max-height:300px;overflow:auto}button,select{font-size:16px;padding:10px;margin:4px 0;width:100%;border-radius:8px}button{background:#246344;color:#fff;border:0}button:disabled{opacity:.5}progress{width:100%}.warn{background:#fff3cd;padding:8px;border-radius:8px;font-size:14px}</style></head>
+<body><h1>Banc d'essai de l'IA locale</h1>
+<p class="warn">Ce test télécharge un modèle de langage (plusieurs centaines de Mo) depuis internet, <b>une seule fois</b>, puis le garde sur l'appareil. Aucune donnée de Mon Assiette n'est lue ni envoyée : les questions sont des phrases de test. Utilise le Wi-Fi.</p>
+<h2>1. Appareil</h2><pre id="envOut">…</pre>
+<h2>2. Modèle</h2><select id="model"></select><button id="go">Lancer le test</button><progress id="bar" value="0" max="100"></progress><div id="barText"></div>
+<button id="del" style="background:#8a2b2b">Supprimer ce modèle de l'appareil</button>
+<h2>3. Journal</h2><pre id="log"></pre>
+<h2>4. Rapport (à me renvoyer)</h2><textarea id="report" rows="8"></textarea><button id="copy">Copier le rapport</button><button id="clear" style="background:#666">Effacer les résultats</button>
+<script type="module" src="ia/probe.js"></script></body></html>
